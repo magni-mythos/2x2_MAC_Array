@@ -60,7 +60,7 @@ src/mac_cell.v          one multiply-accumulate cell
 src/mac_array_2x2.v     2x2 array of mac_cell
 tb/mac_array_2x2_tb.v   testbench (prints the result matrix)
 sim/*.wcfg              Vivado waveform configuration
-docs/                   study notes (PDF)
+docs/                   study notes (PDF), waveform
 ```
 
 ## Run it in Vivado
