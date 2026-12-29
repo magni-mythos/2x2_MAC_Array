@@ -1,0 +1,25 @@
+# Vivado generated folders and files
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.dcp
+*.str
+*.backup.*
+webtalk*
+
+# Vivado project file (it holds local paths; recreate the project from src/ and tb/)
+*.xpr
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
