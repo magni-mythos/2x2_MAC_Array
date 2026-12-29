@@ -83,12 +83,6 @@ Only a single `mac_cell` has been synthesized (target `xc7a35tcpg236-1`): 76 LUT
 - Ports are connected by position, not by name, so the order must match the port list.
 - Fixed at 2x2, and the input skew is done by hand in the testbench.
 
-## Next steps
-
-- Self-checking testbench with random signed matrices compared against a reference.
-- Named port connections and a parameterised NxN version using `generate`.
-- A weight-stationary variant, to compare the two dataflows.
-
 ## Starting point and credits
 
 I started from a provided starter design. In it the four cells were independent with `c_in` tied to 0, so it did not compute a matrix product. I changed it so that data passes between neighbouring cells, each cell accumulates its own result, and only 4 edge inputs are needed. The notes PDF lists the changes in section 6.
